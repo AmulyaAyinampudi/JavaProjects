@@ -1,2 +1,2 @@
 # JavaProjects
-Java projects done by me using eclipse
+Java console projects done by me using eclipse
